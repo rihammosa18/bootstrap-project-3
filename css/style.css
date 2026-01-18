@@ -1,0 +1,814 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 8600px;
+}
+.main{
+    position: relative;
+}
+.header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: #000;
+    z-index: 1000;
+    opacity: 0.9;
+}
+.header-logo{
+    /* border: 2px solid #000; */
+    border: none;
+    /* outline: none;
+    box-shadow: none; */
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-image: url(../images/2f40a1b5921d013132bee90cce447828.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.navbar-brand{
+    font-size: 30px;
+    font-weight: bold;
+    /* color: #fff !important; */
+    color: #ff9900;
+    margin-left: 10px;
+}
+.navbar-nav {
+    font-size: 23px;
+}
+.nav-link:hover {
+    background-color: #ff9900;
+    color: white;
+    border-radius: 5px;
+    /* padding: 5px 10px; */
+    transition: 0.3s; 
+}
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6); /* أسود شفاف */
+    padding: 15px 20px;
+    border-radius: 8px;
+     bottom: 10%;
+}
+
+.icons {
+    position: fixed;
+    top: 150px;    /* المسافة من أعلى الصفحة */
+    right: 0px;    /* مثبت على اليمين */
+    z-index: 1000;
+    cursor: pointer;
+}
+.social-icon i {
+    color: #FFD700 !important;  /* أصفر */
+    margin-bottom: 15px;         /* مسافة بين كل أيقونة رأسياً */
+    font-size: 60px;             /* حجم الأيقونة */
+    transition: transform 0.3s;  /* حركة بسيطة عند المرور */
+}
+
+/* تأثير Hover */
+.social-icon i:hover {
+    transform: scale(1.2);       /* تكبير بسيط عند المرور */
+    color: #FFC107 !important;   /* أصفر أفتح عند المرور */
+}
+
+/* //////////////////////////////////////////////////////////////////// */
+
+/* Hero Section */
+.hero-section {
+    background-color: #fdf6e3; /* بيج فاتح */
+    padding: 60px 40px;
+    border-radius: 12px;
+}
+
+/* العنوان */
+.hero-title {
+    color: #1a1a1a; /* أسود غامق للنص */
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* النص */
+.hero-text {
+    color: #333333; /* رمادي غامق للنص */
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* زرار Learn More */
+.btn-custom {
+    background-color: #FFC107; /* أصفر مطعمك */
+    color: #000; /* نص أسود للوضوح */
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 10px 30px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #ffb300; /* أصفر أفتح عند المرور */
+    transform: scale(1.05);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 992px) {
+    .hero-section {
+        padding: 50px 30px;
+        text-align: center;
+    }
+    .hero-title { font-size: 28px; }
+    .hero-text { font-size: 16px; }
+    .btn-custom { padding: 8px 25px; font-size: 16px; }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 40px 20px;
+    }
+    .hero-title { font-size: 22px; }
+    .hero-text { font-size: 14px; }
+    .btn-custom { padding: 6px 20px; font-size: 14px; }
+}
+/* /////////////////////////////////////////////////////////////////// */
+
+ .bg-beige {
+    background-color: #fdf6e3; /* بيج فاتح */
+  }
+
+  .bg-yellow {
+    background-color: #FFC107; /* أصفر مطعمك */
+  }
+
+  /* نصوص داخل الأكوردين */
+  .accordion-body {
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+    margin-bottom: 8px;
+  }
+
+  /* Hover effect على الأكوردين */
+  .accordion-button:hover {
+    background-color: #ffb300; /* أصفر أفتح عند المرور */
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .accordion-body {
+      font-size: 14px;
+    }
+    .accordion-button {
+      font-size: 16px;
+    }
+  }
+  /* ////////////////////////////////////////////////////////////////// */
+
+  .bg-beige {
+    background-color: #fdf6e3; /* بيج فاتح للخلفية */
+}
+
+.text-dark {
+    color: #1a1a1a; /* نص غامق واضح */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body h2 {
+        font-size: 20px;
+    }
+
+    .card-body p {
+        font-size: 14px;
+    }
+}
+
+  /* /////////////////////////////////////////////////////////////// */
+
+  .bg-beige {
+    background-color: #fdf6e3; /* بيج فاتح */
+}
+
+.text-yellow {
+    color: #FFC107; /* أصفر مطعمك */
+    font-weight: bold;
+}
+
+.btn-yellow {
+    background-color: #FFC107;
+    color: #000;
+    font-weight: bold;
+    border-radius: 25px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-yellow:hover {
+    background-color: #ffb300; /* أصفر أفتح عند المرور */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-title {
+        font-size: 20px;
+    }
+
+    .btn-yellow {
+        padding: 6px 15px;
+        font-size: 14px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+}
+
+/* //////////////////////////////////////////////////////////// */
+.btn-copy {
+  background-color: #FFC107; /* أصفر مستردة */
+  color: #000;
+  border: none;
+  width: 80px;
+  height: 40px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.btn-copy:hover {
+  background-color: #ffb300; /* أغمق شوية */
+  transform: scale(1.08);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  color: #000;
+}
+
+/* عند الضغط */
+.btn-copy:active {
+  transform: scale(0.95);
+}
+/* /////////////////////////////////////////////////////// */
+/* لون placeholder */
+.custom-textarea::placeholder {
+  color: #FFC107;       /* أصفر مستردة */
+  font-weight: bold;
+  opacity: 1;           /* علشان يفضل واضح */
+}
+
+/* لما تضغطي على الحقل */
+.custom-textarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+#copyBtn:hover {
+  transform: scale(1.05);
+  background-color: #ffb300; /* أصفر أفتح عند المرور */
+}
+/* //////////////////////////////////////////////////// */
+
+.flex-image{
+    height: 100%;
+    background-image: url("../images/45ea2c14bcca0baa48a77f76d9f9641b.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* desktop فقط */
+@media (min-width: 992px) {
+    .flex-image{
+        background-attachment: fixed;
+    }
+}
+
+/* /////////////////////////////////////////////////////// */
+.food-card {
+  position: relative;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.food-card::before,
+.food-card::after {
+  content: "";
+  position: absolute;
+  background-color: rgba(255, 193, 7, 0.2); /* لون مشروعك شفاف */
+  z-index: 2;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.food-card::before {
+  top: 0;
+  left: 0;
+}
+
+.food-card::after {
+  bottom: 0;
+  right: 0;
+}
+
+.food-card:hover::before,
+.food-card:hover::after {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+
+.food-img {
+  height: 300px;
+  overflow: hidden;
+}
+
+.food-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover .food-img img {
+  transform: scale(1.05);
+}
+
+.food-content {
+  padding: 18px;
+  background-color: #f8f5f0;
+  position: relative;
+  z-index: 3; /* عشان النص يفضل فوق الـ before/after */
+}
+
+.food-content h4 {
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.food-content p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .food-img {
+    height: 220px;
+  }
+}
+
+
+/* /////////////////////////////////////////////////////// */
+.team-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: scale(0.97);
+}
+
+.team-img {
+  position: relative;
+  width: 100%;
+  height: 350px;
+}
+
+.team-img img:first-child {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* filter: brightness(90%); تعتيم خفيف للصورة */
+  border-radius: 12px;
+}
+
+.team-avatar {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+ 
+  border: 3px solid #FFC107; 
+  object-fit: cover;
+  z-index: 2;
+}
+
+.team-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* padding: 20px; */
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  /* opacity: 0; */
+  transition: opacity 0.3s ease;
+  text-align: center;
+  z-index: 3;
+}
+.team-overlay-content {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+}
+
+.team-card:hover .team-overlay {
+  opacity: 1;
+}
+
+.team-overlay h4 {
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.team-overlay p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.btn-warning {
+  background-color: #FFC107;
+  color: #000;
+  font-weight: 700;
+  border: none;
+}
+
+@media (max-width: 992px) {
+  .team-img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .team-img {
+    height: 250px;
+  }
+  .team-avatar {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* /////////////////////////////////////////////////////// */
+.podcast-container {
+  max-width: 80%;
+}
+
+.podcast-section h3 {
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.podcast-date {
+  color: #f4a261;
+  font-weight: 600;
+}
+
+.date-line {
+  width: 80px;
+  height: 3px;
+  background: #f4a261;
+  margin: 8px 0 15px;
+}
+
+.podcast-section p {
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.podcast-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.podcast-badge {
+  background: #f4a261;
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.time {
+  color: #777;
+  font-weight: 500;
+}
+
+/* Image */
+.podcast-img {
+  overflow: hidden;
+  border-radius: 12px;
+  transition: 0.4s ease;
+}
+
+.podcast-img img {
+  width: 100%;
+  transition: 0.4s ease;
+}
+
+/* rotation */
+.rotate-right {
+  transform: rotate(3deg);
+}
+
+.rotate-left {
+  transform: rotate(-3deg);
+}
+
+/* hover */
+.podcast-img:hover img {
+  transform: scale(0.95) translateY(-10px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .podcast-container {
+    max-width: 95%;
+  }
+
+  .rotate-right,
+  .rotate-left {
+    transform: rotate(0);
+  }
+
+  .podcast-actions {
+    justify-content: center;
+  }
+
+  .date-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+
+/* /////////////////////////////////////////////////////// */
+
+/* ====== layout الأساسي ====== */
+#dv7{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: stretch;
+}
+
+#div-oblique{
+    border: 1px solid rgba(0, 0, 0, 0.37);
+    overflow: hidden; /* مهم جداً */
+}
+
+/* ====== الصورة ====== */
+#img-oblique{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+#div-oblique:hover #img-oblique {
+    transform: scale(0.97); /* تصغر مش تكبر */
+}
+
+/* ====== الخط تحت التاريخ ====== */
+.line-dv {
+    position: relative;
+}
+
+#line {
+    width: 50px;
+    height: 5px;
+    background-color: rgb(237, 198, 81);
+    position: relative;
+}
+
+#line::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 50px;
+    height: 5px;
+    background-color: rgb(237, 198, 81);
+    transition: width 0.6s ease;
+}
+
+.card-body:hover #line::after{
+    width: 160px;
+}
+
+/* ====== أزرار البودكاست ====== */
+.pod button {
+    padding: 4px 10px; 
+    border: 1px solid #000;
+    background-color: rgb(130, 181, 212);
+    border-radius: 6px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.pod button:hover {
+    background-color: rgb(42, 104, 142);
+    color: #fff;
+}
+
+/* ====== Desktop فقط (clip-path) ====== */
+@media (min-width: 992px) {
+    .img-clip {
+        clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .img-clip2 {
+        clip-path: polygon(0 0, 74% 0, 100% 100%, 0 100%);
+    }
+
+    #div-oblique{
+        height: 350px;
+    }
+}
+
+/* ====== Tablet & Mobile ====== */
+@media (max-width: 991px) {
+
+    #dv7{
+        flex-direction: column; /* الصورة فوق */
+    }
+
+    #div-oblique{
+        height: auto; /* يلغي الكسر */
+    }
+
+    #img-oblique{
+        height: 250px; /* ارتفاع ثابت لطيف */
+        clip-path: none !important; /* مهم */
+    }
+
+    .card-body{
+        padding: 20px;
+        text-align: left;
+    }
+}
+
+/* ====== Mobile صغير ====== */
+@media (max-width: 576px) {
+
+    #img-oblique{
+        height: 220px;
+    }
+
+    .card-title{
+        font-size: 20px;
+    }
+
+    .card-text{
+        font-size: 15px;
+    }
+}
+
+
+/* /////////////////////////////////////////////////////// */
+
+
+.social-card{
+    height: 230px;
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.social-card:hover{
+    transform: translateY(-6px);
+}
+
+.social-card p,
+.social-card span{
+    color: #f0c400; /* الأصفر بتاع مشروعك */
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+.social-card img{
+    max-width: 80%;
+    max-height: 120px;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+.social-card:hover img{
+    transform: scale(0.95);
+}
+
+/* موبايل */
+@media (max-width: 576px){
+    .social-card{
+        height: auto;
+        gap: 15px;
+    }
+}
+
+
+/* ///////////////////////////////////////////////////////////////// */
+
+
+/* ================= Footer ================= */
+.footer-section{
+    background-color: #0b0b0b;
+    color: #cfcfcf;
+}
+
+.footer-box{
+    text-align: center;
+}
+
+.footer-box img{
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    border: 2px solid #d4af37;
+    margin-bottom: 12px;
+}
+
+.footer-box h4{
+    color: #d4af37;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.footer-line{
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #d4af37;
+    margin: 10px auto 15px;
+}
+
+.footer-box a{
+    display: block;
+    color: #cfcfcf;
+    text-decoration: none;
+    margin: 6px 0;
+    transition: 0.3s ease;
+}
+
+.footer-box a:hover{
+    color: #d4af37;
+    letter-spacing: 0.5px;
+}
+
+/* copyright */
+
+.copyright{
+    background-color: #070707;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.copyright .line{
+    display: block;
+    height: 1px;
+    width: 100%;
+    background-color: #d4af37;
+    margin: 10px 0;
+}
+
+.copyright p{
+    margin: 0;
+    color: #bfbfbf;
+    font-size: 16px;
+}
+
+.copyright strong{
+    color: #d4af37;
+}
+.copyright p{
+    font-size: 21px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

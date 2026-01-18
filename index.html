@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Project</title>
+  <!-- CSS Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+   
+</head>
+
+
+<body>
+       
+<div class="main">
+  <div class="header">
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark  fixed-top">
+  <div class="container-fluid">
+     <button class="header-logo"></button>
+    <a class="navbar-brand" href="javascript:void(0)">Shawarma House</a>
+    <button class=" navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link " href="javascript:void(0)">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">About Us</a>
+        </li>
+         <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Menu</a>
+          <ul class="dropdown-menu">
+             <li><a class="dropdown-item" href="#">Shawarma</a></li>
+             <li><a class="dropdown-item" href="#">Burger</a></li>
+             <li><a class="dropdown-item" href="#">Broasted</a></li>
+             <li><a class="dropdown-item" href="#">Baby Meals</a></li>
+             <li><hr class="dropdown-divider"></li>
+             <li><a class="dropdown-item" href="#">Drinks</a></li> 
+             <li><a class="dropdown-item" href="#">More...</a></li> 
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Contact</a>
+        </li>
+      </ul>
+    <!-- //////////////////////////////////////////////////////////////////////// -->
+      <form class="d-flex">
+         <input class="form-control me-2" type="text" placeholder="Search"  style="width: 200px;">
+         <button class="btn btn-primary me-2" type="button"   style="width: 120px;">Search</button>
+          
+         <button type="button" class="btn btn-warning fw-bold " data-bs-toggle="modal" data-bs-target="#loginModal"   style="width: 120px;">
+             Login
+         </button>
+
+      </form>
+      
+
+    </div>
+  </div>
+   
+</nav>
+
+ </div><!-- header -->
+<!-- ////////////////////////////////////////////////////////////// -->
+
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+  </div>
+  
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/f8f0e992ab4d4375f0c41c8b06758d31.jpg" alt="Los Angeles" class="d-block" style="width:1550px; height:800px;">
+      <div class="carousel-caption">
+         <h3>Shawarma House</h3>
+         <p>Best taste in town</p>
+
+         <button type="button" class="btn btn-warning mt-2">  
+              <!-- onclick="window.location.href='tel:01234567890'" -->
+             Call Now
+          </button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/a7da5d3774f3294415b2e242564f428f.jpg" alt="Los Angeles" class="d-block" style="width:1550px; height:800px;">
+      <div class="carousel-caption">
+         <h3>Shawarma</h3>
+         <p>One bite is never enough 🌯
+             the perfect mix of spices, taste, and freshness!</p>
+
+         <button type="button" class="btn btn-warning mt-2">  
+              <!-- onclick="window.location.href='tel:01234567890'" -->
+             Call Now
+          </button>
+      </div> 
+    </div>
+    <div class="carousel-item">
+      <img src="images/c2cf90cb0726220f26e29933af62ea1f.jpg2.jpg" alt="Los Angeles" class="d-block" style="width:1550px; height:800px;">
+      <div class="carousel-caption">
+       <h3>Broasted</h3>
+         <p>Crispy perfection 🍗freshly fried and delicious in every bite!</p>
+
+         <button type="button" class="btn btn-warning mt-2">  
+              <!-- onclick="window.location.href='tel:01234567890'" -->
+             Call Now
+          </button>
+      </div>  
+    </div>
+    <div class="carousel-item">
+      <img src="images/704e0fb8d99cf1c6d59a0b1d4d1f25b1.jpg" alt="Los Angeles" class="d-block" style="width:1550px; height:800px;">
+      <div class="carousel-caption">
+         <h3>Juice</h3>
+         <p>100% fresh & healthy 🍹bursting with fruity goodness in every glass</p>
+
+         <button type="button" class="btn btn-warning mt-2">  
+              <!-- onclick="window.location.href='tel:01234567890'" -->
+             Call Now
+          </button>
+      </div> 
+    </div>
+  </div>
+  
+  <!-- Left and right controls/icons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- ///////////////////////////////////////////////////////// -->
+
+<!-- 
+ <div class="icons   lead  fs-2   mr-4 mt-5">
+<nav class="navbar fs-1  lead  " aria-label="Social media links">
+  <ul class="navbar-nav   "   style="font-size:60px;">
+    <li class="nav-item social-icon">
+     <a i class="fab fa-facebook-square       "></i></a>
+    </li>
+    <li class="nav-item  social-icon">
+      <a i class="fab fa-whatsapp-square    "  ></i></a>
+    </li>
+    <li class="nav-item social-icon">
+      <a i class="fab fa-twitter-square     text-p"></i></a>
+    </li>
+      <li class="nav-item  social-icon">
+      <a i class="fab fa-linkedin"></i></a>
+    </li>
+      <li class="nav-item  social-icon">
+      <a i class="fab fa-instagram-square"></i></a>
+    </li>
+  </ul>
+</nav>
+<br>
+</div> -->
+
+
+
+<div class="icons">
+  <ul class="navbar-nav d-flex flex-column" style="list-style:none; padding-left:0;">
+    <li class="nav-item social-icon">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a>
+    </li>
+    <li class="nav-item social-icon">
+      <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp-square"></i></a>
+    </li>
+    <li class="nav-item social-icon">
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter-square"></i></a>
+    </li>
+    <li class="nav-item social-icon">
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </li>
+    <li class="nav-item social-icon">
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram-square"></i></a>
+    </li>
+  </ul>
+</div>
+
+
+ <!-- <div class="icons mt-5">
+  <a href="#"><i class="fab fa-facebook-square social-icon"></i></a>
+  <a href="#"><i class="fab fa-whatsapp-square social-icon"></i></a>
+  <a href="#"><i class="fab fa-twitter-square social-icon"></i></a>
+  <a href="#"><i class="fab fa-linkedin social-icon"></i></a>
+  <a href="#"><i class="fab fa-instagram-square social-icon"></i></a>
+</div>  -->
+
+
+
+</div><!-- main -->
+
+<!-- //////////////////////////////////////////////////////////// -->
+  <!-- Modal: Login -->
+
+      <div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+
+      <!-- Header -->
+      <div class="modal-header border-0">
+        <h4 class="modal-title fw-bold">Log in</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+
+          <!-- Password -->
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="••••">
+          </div>
+
+          <!-- Remember me -->
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="rememberMe">
+            <label class="form-check-label" for="rememberMe">
+              Remember me
+            </label>
+          </div>
+
+          <!-- Button -->
+          <button type="submit" class="btn btn-warning w-100 fw-bold">
+            Log in
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- //////////////////////////////////////////////////////////////// -->
+
+<div class="container-fluid hero-section  shadow-lg p-4 mb-4">
+  <div class="card bg-transparent border-0">
+    <div class="card-body text-center text-md-start">
+
+      <h2 class="hero-title mb-3">
+        Welcome to Shawarma House!
+      </h2>
+
+      <p class="hero-text mb-4">
+        We serve freshly prepared shawarma, crispy broasted, and refreshing juices made with the finest ingredients.
+      </p>
+
+      <button type="button" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#myModal">
+        Learn More
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<!-- ///////////////////////////////////////////////////////////////// -->
+<!-- خط فاصل -->
+<hr class="my-3 shadow-lg" style="border-top: 2px solid #ccc; width: 100%;">
+
+<!-- Section رئيسية -->
+<div class="container-fluid bg-beige shadow-lg p-4 mb-4" style="border-radius: 12px;">
+  <div class="card bg-beige shadow-lg" style="border: none;">
+    <div class="card-body text-center">
+      
+      <h2 class="text-dark fw-bold mb-3">
+        Taste Our Signature Dishes & Refreshing Drinks
+      </h2>
+
+      <p class="text-dark mb-0">
+        Enjoy freshly prepared shawarma, golden crispy broasted chicken, and natural juices bursting with flavors – all made with love.
+      </p>
+
+    </div>
+  </div>
+</div>
+
+<!-- Accordion -->
+<div class="accordion" id="accordionExample">
+
+  <!-- شاورما -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button bg-yellow text-dark fw-bold" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Delicious Shawarma
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body bg-light text-dark">
+        Freshly grilled, perfectly spiced shawarma that melts in your mouth. Taste the authentic flavors crafted by our expert chefs.
+      </div>
+    </div>
+  </div>
+
+  <!-- بروستد -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed bg-yellow text-dark fw-bold" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Crispy Broasted
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body bg-light text-dark">
+        Our broasted chicken is golden, crispy on the outside, juicy on the inside. Perfect for lunch, dinner, or sharing with family.
+      </div>
+    </div>
+  </div>
+
+  <!-- عصاير -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed bg-yellow text-dark fw-bold" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Fresh Juices
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body bg-light text-dark">
+        Refresh yourself with our freshly squeezed juices. Bursting with natural flavors to complement your meal perfectly.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- /////////////////////////////////////////////////////////// -->
+
+
+<hr class="my-3  shadow-lg" style="border-top: 2px  solid #ccc; width: 100%;" >
+
+<!-- /////////////////////////////////////////// -->
+<div class="container-fluid bg-beige shadow-lg p-4 mb-4" style="border-radius: 5px;">
+  <div class="card bg-beige shadow-sm" style="border: none;">
+    <div class="card-body text-center shadow-lg">
+      <h2 class="text-dark fw-bold mb-0">Translate From Arabic To English</h2>
+    </div>
+  </div>
+</div>
+
+<div class="translated1">
+  <div class="container-fluid shadow-lg p-4" style="background-color:#f8f5f0; border-radius:12px;">
+    <div class="card-body">
+      <h2 class="card-title">
+        <span>
+          <span style="color:#333;">Write and Translate </span>
+          <span style="color:#FFC107; cursor:pointer;">Press Here</span>
+        </span>
+      </h2>
+
+      <div class="container-fluid mt-3 d-flex align-items-center gap-2">
+        <button type="button" class="btn fw-bold" id="copyBtn1"
+                style="background-color:#FFC107; color:#000; border:none; width:80px; height:40px;">
+          Copy
+        </button>
+        <span id="copiedText1" style="display:none; color:#FFC107; font-weight:bold;">Copied</span>
+      </div>
+
+      <br>
+
+      <div class="card p-3" style="border-radius:10px;">
+        <textarea id="translateText1" class="form-control border-0"
+                  placeholder="Write here to translate..."
+                  style="height:150px; resize:none;"></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ////////////////////////// النسخة الثانية ////////////////////////// -->
+
+<div class="container-fluid bg-beige shadow-lg p-4 mb-4" style="border-radius: 5px;">
+  <div class="card bg-beige shadow-sm" style="border: none;">
+    <div class="card-body text-center shadow-lg">
+      <h2 class="text-dark fw-bold mb-0">Translate From Arabic To French</h2>
+    </div>
+  </div>
+</div>
+
+<div class="translated1">
+  <div class="container-fluid shadow-lg p-4" style="background-color:#f8f5f0; border-radius:12px;">
+    <div class="card-body">
+      <h2 class="card-title">
+        <span>
+          <span style="color:#333;">Write and Translate </span>
+          <span style="color:#FFC107; cursor:pointer;">Press Here</span>
+        </span>
+      </h2>
+
+      <div class="container-fluid mt-3 d-flex align-items-center gap-2">
+        <button type="button" class="btn fw-bold" id="copyBtn2"
+                style="background-color:#FFC107; color:#000; border:none; width:80px; height:40px;">
+          Copy
+        </button>
+        <span id="copiedText2" style="display:none; color:#FFC107; font-weight:bold;">Copied</span>
+      </div>
+
+      <br>
+
+      <div class="card p-3" style="border-radius:10px;">
+        <textarea id="translateText2" class="form-control border-0"
+                  placeholder="Write here to translate..."
+                  style="height:150px; resize:none;"></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="copyModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-warning fw-bold">Restaurant</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">The text has been copied!</div>
+      <div class="modal-footer border-0">
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ///////////////////////النسخه الثالثه ////////////////////////// -->
+
+<div class="container-fluid bg-beige shadow-lg p-4 mb-4" style="border-radius: 5px;">
+  <div class="card bg-beige shadow-sm" style="border: none;">
+    <div class="card-body text-center shadow-lg">
+      <h2 class="text-dark fw-bold mb-0">Translate From Arabic To German</h2>
+    </div>
+  </div>
+</div>
+
+<div class="translated1">
+  <div class="container-fluid shadow-lg p-4" style="background-color:#f8f5f0; border-radius:12px;">
+    <div class="card-body">
+      <h2 class="card-title">
+        <span>
+          <span style="color:#333;">Write and Translate </span>
+          <span style="color:#FFC107; cursor:pointer;">Press Here</span>
+        </span>
+      </h2>
+
+      <div class="container-fluid mt-3 d-flex align-items-center gap-2">
+        <button type="button" class="btn fw-bold" id="copyBtn3"
+                style="background-color:#FFC107; color:#000; border:none; width:80px; height:40px;">
+          Copy
+        </button>
+        <span id="copiedText3" style="display:none; color:#FFC107; font-weight:bold;">Copied</span>
+      </div>
+
+      <br>
+
+      <div class="card p-3" style="border-radius:10px;">
+        <textarea id="translateText3" class="form-control border-0"
+                  placeholder="Write here to translate..."
+                  style="height:150px; resize:none;"></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="copyModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <h5 class="modal-title text-warning fw-bold">Restaurant</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">The text has been copied!</div>
+      <div class="modal-footer border-0">
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- //////////////////////////////////////////////////////////// -->
+
+<hr class="my-3  shadow-lg" style="border-top: 2px  solid #ccc; width: 100%;" >
+
+<!-- ///////////////////////////////////////////////////////////////////// -->
+
+
+<div class="container-fluid  " style="height: 400px;" width="100%";>
+<div class="flex-image" style="width: 100%; height: 100%; ">
+
+</div>
+
+</div>
+<!-- /////////////////////////////////////////////////////////////////////// -->
+
+<div class="container-fluid shadow-lg p-4"
+     style="background-color:#f8f5f0; border-radius:12px;">
+
+  <div class="card bg-transparent border-0">
+    <div class="card-body text-center">
+
+      <h1 class="fw-bold text-center"
+    style="
+      font-size:clamp(24px, 5vw, 40px);
+      background: linear-gradient(90deg, #FFC107, #d97706);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    ">
+        Best Sellers at Shawarma House
+      </h1>
+
+    </div>
+  </div>
+
+</div>
+<!-- /////////////////////////////////////////////////////////////////////// -->
+ <section class="container-fluid bg-light py-5">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <!-- 1 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/3cc6f95254bf052f0726eb9965a72483.jpg" alt="Shawarma">
+          </div>
+          <div class="food-content">
+            <h4>Delicious Shawarma</h4>
+            <p>Fresh shawarma prepared daily with rich flavor.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/3bb09509effe0e4e8d1525763e3964df.jpg" alt="Broasted">
+          </div>
+          <div class="food-content">
+            <h4>Crispy Broasted</h4>
+            <p>Golden fried chicken with crunchy texture and juicy inside.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/38bb963a9c08bc4b4894b98b9d5ff32c.jpg" alt="Burger">
+          </div>
+          <div class="food-content">
+            <h4>Classic Burger</h4>
+            <p>Juicy beef burger with fresh vegetables and special sauce.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/c53e834c2ea78ef0a2a4b37067c027ef.jpg" alt="Fries">
+          </div>
+          <div class="food-content">
+            <h4>French Fries</h4>
+            <p>Crispy golden fries served hot and perfectly seasoned.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/4b10722fc7bcfff5be611a041e329af9.jpg" alt="Juice">
+          </div>
+          <div class="food-content">
+            <h4>Fresh Juice</h4>
+            <p>100% natural juice made from fresh seasonal fruits.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/50870b77b0ab6ed969a9a43b2d4ddfbc.jpg" alt="Dessert">
+          </div>
+          <div class="food-content">
+            <h4>Sweet Dessert</h4>
+            <p>Delicious dessert to perfectly finish your meal.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/fc0d043e0d0b2aca9edb53696d51bf1b.jpg" alt="Sauce">
+          </div>
+          <div class="food-content">
+            <h4>Special Sauce</h4>
+            <p>Our chef’s secret sauce with unforgettable taste.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="food-card">
+          <div class="food-img">
+            <img src="images/d962221f4a7d7c58472607cb967edea5.jpg" alt="Drinks">
+          </div>
+          <div class="food-content">
+            <h4>Cold Drinks</h4>
+            <p>Refreshing cold drinks to cool you down anytime.</p>
+            <a href="#" class="btn btn-warning fw-bold">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+
+<div class="container-fluid  " style="height: 400px;" width="100%";>
+<div class="flex-image" style="width: 100%; height: 100%; ">
+
+</div>
+
+</div>
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+
+<div class="container-fluid shadow-lg p-4"
+     style="background-color:#f8f5f0; border-radius:12px;">
+
+  <div class="card bg-transparent border-0">
+    <div class="card-body text-center">
+
+      <h1 class="fw-bold text-center"
+    style="
+      font-size:clamp(24px, 5vw, 40px);
+      background: linear-gradient(90deg, #FFC107, #d97706);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    ">
+     Thanks For Our Amazing Team
+      </h1>
+
+    </div>
+  </div>
+
+</div>
+
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+
+<section class="container-fluid py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <!-- Person 1 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="card team-card shadow-lg">
+          <div class="team-img">
+            <img src="images/63827936ed1dca60e742ab37c24adc5d.jpg" alt="Mahmoud Younes">
+          </div>
+          <div class="team-overlay">
+            <img src="images/63827936ed1dca60e742ab37c24adc5d.jpg" class="team-avatar" alt="Mahmoud Younes">
+            <div class="team-overlay-content">
+            <h4>Mahmoud Younes</h4>
+            <p>Social Media Manager - Shawarma House Project</p>
+            <p class="card-text"><i class="far fa-clock  p-2"></i>July 25,2025</p>
+            <a href="#" class="btn btn-warning fw-bold">Know More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Person 2 -->
+      <div class="col-xl-4 col-md-6 col-sm-12">
+        <div class="card team-card shadow-lg">
+          <div class="team-img">
+            <img src="images/a6449101d81731a30254d352607d6069.jpg" alt="Adam Mahmoud">
+          </div>
+          <div class="team-overlay">
+            <img src="images/a6449101d81731a30254d352607d6069.jpg"class="team-avatar" alt="Adam Mahmoud">
+            <div class="team-overlay-content">
+               <h4>Adam Mahmoud</h4>
+               <p>Marketing Specialist - Shawarma House Project</p>
+               <p class="card-text"><i class="far fa-clock  p-2"> </i>July 25,2025</p>
+            <a href="#" class="btn btn-warning fw-bold">Know More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Person 3 -->
+      <div class="col-xl-4 col-md-6 col-sm-12 ">
+        <div class="card team-card shadow-lg ">
+          <div class="team-img ">
+            <img src="images/6accf0c32cdb041652aafcfd5c178f11.jpg" alt="Riham Mousa">
+          </div>
+          <div class="team-overlay">
+            <img src="images/6accf0c32cdb041652aafcfd5c178f11.jpg" class="team-avatar" alt="Riham Mousa">
+            <div class="team-overlay-content">
+            <h4>Riham Mousa</h4>
+            <p>UI/UX Designer - Shawarma House Project</p>
+            <p class="card-text"><i class="far fa-clock  p-2"></i>July 25,2025</p>
+            <a href="#" class="btn btn-warning fw-bold">Know More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- /////////////////////////////////////////////////////////////////////////////// -->
+  <div class="container-fluid shadow-lg p-4"
+     style="background-color:#f8f5f0; border-radius:12px;">
+
+  <div class="card bg-transparent border-0">
+    <div class="card-body text-center">
+
+      <h1 class="fw-bold text-center"
+    style="
+      font-size:clamp(24px, 5vw, 40px);
+      background: linear-gradient(90deg, #FFC107, #d97706);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    ">
+      Restaurant News & Podcasts
+      </h1>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+<br>
+<div class="container" style="padding: 20 10;">
+<div class="card mb-3  shadow-lg" style="max-width: 1200px; margin: auto;"  id="div-oblique" >
+      <div class="row g-0">
+        <div class="col-md-5" id="img-div">
+          <img src="images/c177d999b63fb8c4a4c903ab3cad7d7d.jpg" class="img-fluid rounded-start img-clip2"  id="img-oblique"  style="height: 350px; width: 500px;" alt="...">
+          </div>
+        <div class="col-md-7">
+          <div class="card-body">
+            <h2 class="card-title text-warning">From Our Kitchen to Your Table </h2>
+            <br>
+            <i class="fas fa-calendar-alt"></i><span>Mon,May 15th 2025</span>
+            <div class="line-dv"><p id="line"></p></div>
+            <p class="card-text">  In this episode, we talk about how our restaurant started, the passion
+          behind every dish, and how we carefully select our ingredients to deliver
+          unforgettable flavors to our guests every single day.</p>
+          <br>
+          <br>
+       <div class="podcast-actions">
+          <span class="badge podcast-badge" style="cursor: pointer;"> Podcast</span>
+          <span class="time" style="cursor: pointer;"><i class="far fa-clock"></i> 43 mins</span>
+          <a href="#" class="btn btn-warning fw-bold" style="cursor: pointer;">Play Episode</a>
+        </div>
+                </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3  shadow-lg" style="max-width: 1200px; margin: auto;"  id="div-oblique" >
+      <div id="dv7" class="row g-0">
+        <div class="col-md-5 " id="img-div">
+          <img src="images/431b6396e09961c7559f48646db64de0.jpg" class="img-fluid rounded-start img-clip  "  id="img-oblique" style="height: 350px; width: 500px;" alt="...">
+          </div>
+        <div class="col-md-7">
+          <div class="card-body">
+            <h2 class="card-title " style="color:#FFC107;">The Secret Behind Our Signature Dishes </h2>
+            <br>
+            <i class="fas fa-calendar-alt"></i><span>Mon , May 15th 2025</span>
+            <div class="line-dv"><p id="line"></p></div>
+            <p class="card-text">
+          Discover the secrets behind our most loved dishes. From special spices
+          to unique cooking techniques, our chefs share how we create flavors that
+          keep our customers coming back.
+        </p>
+        <br>
+        <br>
+ <div class="podcast-actions">
+          <span class="badge podcast-badge"style="cursor: pointer;">Podcast</span>
+          <span class="time" style="cursor: pointer;"><i class="far fa-clock"></i> 43 mins</span>
+          <a href="#" class="btn btn-warning fw-bold"style="cursor: pointer;">Play Episode</a>
+        </div>
+                </div>
+        </div>
+      </div>
+    </div> 
+    <div class="card mb-3  shadow-lg" style="max-width: 1200px; margin: auto;"  id="div-oblique" >
+      <div class="row g-0">
+        <div class="col-md-5" id="img-div">
+          <img src="images/b5c9123f1e52000b36c32bad9267f65d.jpg" class="img-fluid rounded-start img-clip2"  id="img-oblique" style="width: 500px; height: 350px;" alt="...">
+          </div>
+        <div class="col-md-7">
+          <div class="card-body">
+            <h2 class="card-title  text-warning">Why Fresh Ingredients Matter</h2>
+            <br>
+            <i class="fas fa-calendar-alt"></i><span>Mon , May 15th 2025</span>
+            <div class="line-dv"><p id="line"></p></div>
+            <p class="card-text">
+          Fresh ingredients are the heart of our kitchen. In this episode, we
+          explain how quality ingredients impact taste, health, and the overall
+          dining experience we strive to offer.
+        </p>
+        <br>
+        <br>
+ <div class="podcast-actions">
+          <span class="badge podcast-badge"style="cursor: pointer;">Podcast</span>
+          <span class="time" style="cursor: pointer;"><i class="far fa-clock"></i> 43 mins</span>
+          <a href="#" class="btn btn-warning fw-bold" style="cursor: pointer;">Play Episode</a>
+        </div>
+                </div>
+        </div>
+      </div>
+    </div>
+    <div class="card mb-3  shadow-lg" style="max-width: 1200px; margin: auto;"  id="div-oblique" >
+      <div id="dv7" class="row g-0">
+        <div class="col-md-5" id="img-div">
+          <img src="images/56dc2bc7b8cdcb8cd940264003179a90.jpg" class="img-fluid rounded-start img-clip"  id="img-oblique" style="width: 500px; height: 350px;" alt="...">
+          </div>
+        <div class="col-md-7">
+          <div class="card-body">
+            <h2 class="card-title  text-warning">Creating the Perfect Dining Experience</h2>
+            <br>
+            <i class="fas fa-calendar-alt"></i><span>Mon , May 15th 2025</span>
+            <div class="line-dv"><p id="line"></p></div>
+            <p class="card-text">
+          A great restaurant is more than food. We talk about atmosphere, service,
+          and how every detail is designed to make our guests feel comfortable,
+          welcomed, and happy.
+        </p>
+        <br>
+        <br>
+             <div class="podcast-actions">
+          <span class="badge podcast-badge"style="cursor: pointer;">Podcast</span>
+          <span class="time" style="cursor: pointer;"><i class="far fa-clock"></i> 43 mins</span>
+          <a href="#" class="btn btn-warning fw-bold" style="cursor: pointer;">Play Episode</a>
+        </div>          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+<br>
+ <div class="container-fluid shadow-lg p-4"
+     style="background-color:#f8f5f0; border-radius:12px;">
+
+  <div class="card bg-transparent border-0">
+    <div class="card-body text-center">
+
+      <h1 class="fw-bold text-center"
+    style="
+      font-size:clamp(24px, 5vw, 40px);
+      background: linear-gradient(90deg, #FFC107, #d97706);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    ">
+      Join Us Today!
+      </h1>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+
+<div class="container mt-4 p-4 shadow-lg rounded-4" style="background-color:#f8f5f0;">
+  <div class="row g-4 justify-content-center">
+
+    <!-- Card 1 -->
+    <div class="col-lg-3 col-md-5 col-sm-12">
+      <div class="social-card">
+        <p>Like The Page</p>
+        <img src="images/d1bfa97a3dd4a8b4eedea7d53f0f3e7a.jpg" alt="">
+        <span>Go To Link</span>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-3 col-md-5 col-sm-12">
+      <div class="social-card">
+        <p>Watch Videos</p>
+        <img src="images/4312fffa4edf92cb597c0ec9d7c3fe02.jpg" alt="">
+        <span>Go To Link</span>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-3 col-md-5 col-sm-12">
+      <div class="social-card">
+        <p>Watch Videos</p>
+        <img src="images/linkd.jpg" alt="">
+        <span>Go To Link</span>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-lg-3 col-md-5 col-sm-12">
+      <div class="social-card">
+        <p>Follow Us</p>
+        <img src="images/3b54786f81719c3b3de6520bda675acd.jpg" alt="">
+        <span>Go To Link</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- /////////////////////////////////////////////////////////////////////// -->
+ <br>
+ <footer class="footer-section">
+  <div class="container py-5">
+    <div class="row gy-5 justify-content-center">
+
+      <div class="col-md-4 footer-box">
+         <img src="images/2f40a1b5921d013132bee90cce447828.jpg">
+        <h4>About Shawarma House</h4>
+        <span class="footer-line"></span>
+
+        <a href="#">Contact Us</a>
+        <a href="#">Our Story</a>
+        <a href="#">Meet Our Chefs</a>
+      </div>
+
+      <div class="col-md-4 footer-box">
+         <img src="images/2f40a1b5921d013132bee90cce447828.jpg">
+        <h4>Quick Links</h4>
+        <span class="footer-line"></span>
+
+        <a href="#">Our Menu</a>
+        <a href="#">Special Offers</a>
+        <a href="#">Online Orders</a>
+      </div>
+
+      <div class="col-md-4 footer-box">
+        <img src="images/2f40a1b5921d013132bee90cce447828.jpg">
+        <h4>Our Values</h4>
+        <span class="footer-line"></span>
+
+        <a href="#">Fresh Ingredients</a>
+        <a href="#">Quality & Taste</a>
+        <a href="#">Customer Happiness</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="copyright">
+    <span class="line"></span>
+    <p>© 2026 <strong>Riham Mousa</strong> — All Rights Reserved.</p>
+
+    <span class="line"></span>
+  </div>
+</footer>
+
+<!-- ////////////////////////////////////////////////////////// -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>document.addEventListener("DOMContentLoaded", function () {
+  // وظيفة لكل زرار نسخة أولى
+  function setupCopy(copyBtnId, textareaId, copiedTextId) {
+    const copyBtn = document.getElementById(copyBtnId);
+    const textarea = document.getElementById(textareaId);
+    const copiedText = document.getElementById(copiedTextId);
+
+    copyBtn.addEventListener("click", function () {
+      textarea.select();
+      document.execCommand("copy");
+
+      // إظهار كلمة Copied
+      copiedText.style.display = "inline";
+
+      // إخفاء كلمة Copied بعد ثانيتين
+      setTimeout(() => {
+        copiedText.style.display = "none";
+      }, 2000);
+
+      // إظهار المودال
+      const modal = new bootstrap.Modal(document.getElementById("copyModal"));
+      modal.show();
+    });
+  }
+
+  // تطبيق على النسختين
+  setupCopy("copyBtn1", "translateText1", "copiedText1");
+  setupCopy("copyBtn2", "translateText2", "copiedText2");
+  setupCopy("copyBtn3", "translateText3", "copiedText3");
+});</script>
+
+
+</body>
+</html>
